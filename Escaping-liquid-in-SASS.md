@@ -8,9 +8,7 @@ When you do this with a normal Shopify theme you'll create a `style.scss.liquid`
 
 But we are doing things a little backwards. To be able to get Shopify to compile our liquid we have to get our sass file, the one that sits outside the theme folder, to create a file inside our theme assets that includes the liquid.
 
-However we cant just write straight liquid into our sass file and expect it to work. When the sass compiler comes across a line of liquid it's going to have a massive tantrum.
-
-![Computer struggling](http://25.media.tumblr.com/tumblr_m8h44tYXlG1qba9rro1_500.gif)
+However we cant just write straight liquid into our sass file and expect it to work. When the sass compiler comes across a line of liquid it's going to have a massive tantrum: [http://25.media.tumblr.com/tumblr_m8h44tYXlG1qba9rro1_500.gif](http://25.media.tumblr.com/tumblr_m8h44tYXlG1qba9rro1_500.gif)
 
 ## So what do we do?
 
