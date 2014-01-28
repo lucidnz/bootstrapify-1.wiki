@@ -1,6 +1,6 @@
 ## Why would we do this?
 
-Shopify allows us to use sass/scss in our theme files, however they don't allow us to use its import rule to concatenate our style sheets. Unfortunately this is we need this if we want to be able to use Bootstrap.
+Shopify allows us to use sass/scss in our theme files, however they don't allow us to use its import rule to concatenate our style sheets. Unfortunately we do need this if we want to be able to use Bootstrap.
 
 So our workaround is that we create our styles sheets with sass outside of the Shopify theme folder and then have it compile these into our theme. This is great if we just want a simple css file, however quite often we need to use liquid inside our style sheets.
 
