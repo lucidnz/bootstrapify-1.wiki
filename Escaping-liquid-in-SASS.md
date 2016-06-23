@@ -31,6 +31,23 @@ Note the `#{' ... '}` around our liquid, this is sass's string interpolation. An
 
 There are a few more tricks that will allow you to escape other kinds of liquid such as if statements. You see them here: [https://gist.github.com/stewartknapman/8346708](https://gist.github.com/stewartknapman/8346708).
 
-## There is one caveat...
+## Using sass' functions
 
-Because we are passing strings through to the sass it does mean that we can't use some of sass's functions like darken, which takes a number.
+It's possible to have scss functions working:
+1. Include your stylesheet file with both `.scss.css` extension: `{{ 'application.scss.css' | asset_url | stylesheet_tag }}`
+
+Now you can use the scss functions like this:
+```scss
+/* {{ settings.color_secondary | prepend: '*\/ $colorSecondary: ' | append: '; \/*' | remove: '\' }} */
+.jadada {
+	background-color: #{'darken($colorSecondary, Q10%)'};
+}
+```
+
+or
+
+```scss
+.jadada {
+	background-color: #{'darken({{ settings.color_secondary }}, 10%)'};
+}
+```
