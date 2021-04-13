@@ -18,13 +18,13 @@ Here is a simple example.
 Say we want to set the colour of our links to whatever is in our theme settings. In Shopify we would write:
 
     a{
-      colour: {{ settings.link-colour }};
+      color: {{ settings.link-color }};
     }
 
 To escape this in our sass we would nee to write it as:
 
     a{
-      colour: #{'{{ settings.link-colour }}'};
+      color: #{'{{ settings.link-color }}'};
     }
 
 Note the `#{' ... '}` around our liquid, this is sass's string interpolation. Another way of writing this would be `colour: unquote('{{ settings.link-colour }}');`
